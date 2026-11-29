@@ -27,3 +27,6 @@ outputs/
 .env
 .env.*
 !.env.example
+
+# Allow real-data documentation; its local .gitignore excludes datasets.
+!/real_data_reproduction/data/

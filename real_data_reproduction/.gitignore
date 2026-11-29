@@ -1,0 +1,12 @@
+# Keep only documentation and empty-directory markers under data.
+/data/*
+!/data/README.md
+!/data/raw/
+!/data/processed/
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Local notebook state.
+.ipynb_checkpoints/
