@@ -8,6 +8,6 @@ Workspace for planned Auto-Prov experiments using DARPA Transparent Computing E3
 - `notebooks/`: exploratory analysis.
 - `results/`: small summaries, metrics, and figures.
 
-Status: folder setup only. No dataset has been downloaded and no experiments have run.
+Status: the user-supplied THEIA JSON is installed locally and the first 20 records have been inspected. The [inspector](scripts/README.md) streams a bounded prefix; [results](results/README.md) report the observed types. Raw data stays out of GitHub.
 
-Planned experiments are the Figure 3a embedding comparison (RoBERTa, MPNet, and DistilBERT) and Figure 3b streaming-clustering comparison, evaluated with Adjusted Rand Index (ARI). Source verification and a small THEIA sample come next.
+Planned experiments are the Figure 3a embedding comparison (RoBERTa, MPNet, and DistilBERT) and Figure 3b streaming-clustering comparison, evaluated with Adjusted Rand Index (ARI). The original download source still needs verification. Balanced sampling and the embedding/clustering experiments have not started.

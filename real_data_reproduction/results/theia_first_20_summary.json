@@ -1,0 +1,34 @@
+{
+  "input_file": "ta1-theia-e3-official-5m.json",
+  "limit": 20,
+  "records_scanned": 20,
+  "scope": "prefix only; not full-dataset counts",
+  "record_type_counts": {
+    "Event": 11,
+    "FileObject": 4,
+    "Host": 1,
+    "NetFlowObject": 1,
+    "Principal": 1,
+    "Subject": 2
+  },
+  "cdm_versions": {
+    "18": 20
+  },
+  "sources": {
+    "SOURCE_LINUX_THEIA": 20
+  },
+  "first_records": [
+    {
+      "record_number": 1,
+      "record_type": "Host"
+    },
+    {
+      "record_number": 2,
+      "record_type": "Principal"
+    },
+    {
+      "record_number": 3,
+      "record_type": "Subject"
+    }
+  ]
+}
