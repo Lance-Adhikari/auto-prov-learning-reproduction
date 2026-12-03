@@ -1,0 +1,57 @@
+{
+  "prefix_counts": {
+    "20": {
+      "Event": 11,
+      "FileObject": 4,
+      "Host": 1,
+      "NetFlowObject": 1,
+      "Principal": 1,
+      "Subject": 2
+    },
+    "100": {
+      "Event": 75,
+      "FileObject": 13,
+      "Host": 1,
+      "MemoryObject": 1,
+      "NetFlowObject": 1,
+      "Principal": 2,
+      "Subject": 7
+    },
+    "10000": {
+      "Event": 9801,
+      "FileObject": 77,
+      "Host": 1,
+      "MemoryObject": 29,
+      "NetFlowObject": 30,
+      "Principal": 4,
+      "Subject": 58
+    },
+    "100000": {
+      "Event": 81328,
+      "FileObject": 5190,
+      "Host": 1,
+      "MemoryObject": 12125,
+      "NetFlowObject": 58,
+      "Principal": 8,
+      "Subject": 1290
+    }
+  },
+  "full_file_target_type_counts": {
+    "Event": 915579,
+    "MemoryObject": 139712,
+    "FileObject": 20012,
+    "Subject": 13916,
+    "NetFlowObject": 907
+  },
+  "selected_counts": {
+    "FileObject": 50,
+    "Event": 50,
+    "NetFlowObject": 50,
+    "MemoryObject": 50,
+    "Subject": 50
+  },
+  "total_selected": 250,
+  "seed": 42,
+  "sample_sha256": "462774605621b9fbd33a71c1cb4cf5cde719a45b8e01da26ad664faa4c879aee",
+  "verification": "Saved sample matches seeded full-file rerun byte for byte; all labels match schema tags. Label masking remains pending."
+}
