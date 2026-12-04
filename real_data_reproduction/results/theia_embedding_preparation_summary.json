@@ -1,0 +1,23 @@
+{
+  "records": 250,
+  "counts_by_type": {
+    "FileObject": 50,
+    "Event": 50,
+    "NetFlowObject": 50,
+    "MemoryObject": 50,
+    "Subject": 50
+  },
+  "label_mismatches": 0,
+  "original_records_containing_own_label": 250,
+  "prepared_texts_containing_own_label": 50,
+  "prepared_label_matches_by_type": {
+    "Event": 0,
+    "MemoryObject": 0,
+    "FileObject": 0,
+    "Subject": 50,
+    "NetFlowObject": 0
+  },
+  "prepared_sha256": "77085f7343a5d28e437644d9e42ec0d97196bd784e651d8e70b6761e04c8dbf3",
+  "reproduced_existing_file": true,
+  "scope": "Case-sensitive own-label substring diagnostic only; not proof of absence of label leakage."
+}

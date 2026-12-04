@@ -15,7 +15,7 @@ A staged exploration of Auto-Prov, a framework for turning system logs into prov
 - [Candidate provenance extraction](stage_03_candidate_provenance_extractor/notes.md): Builds structured records from sample logs.
 - [Reusable extraction rules](stage_04_rule_generator/notes.md): Applies regex rules to further sample logs.
 
-- [Real-data reproduction](real_data_reproduction/README.md): Streaming THEIA inspection and reproducible reservoir sampling of 250 balanced records.
+- [Real-data reproduction](real_data_reproduction/README.md): Streaming THEIA inspection, balanced sampling, sample verification, and candidate embedding-input preparation.
 
 The vectors are synthetic, not real log embeddings. The clustering example is not DBStream. RoBERTa encoding and threat detection are not implemented. Provenance extraction uses deterministic parsing and supplied votes; regex rules are hand-written. The next planned stage is functional node features.
 

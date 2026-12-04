@@ -35,4 +35,15 @@ The sampler uses reservoir sampling across the full file instead of taking the f
 
 The saved sample contains 250 records. A fresh full-file run with seed 42 reproduced the existing sample byte for byte, and all stored labels match their original CDM schema tags. The summary includes the sample SHA-256 without publishing raw records. These balanced pilot proportions do not represent the natural stream distribution.
 
-Step 6E remains pending: review label leakage and define masked embedding inputs. Separating `ground_truth_type` alone is insufficient because the original `datum` schema tag still exposes the record type. No embeddings, DBStream clustering, or ARI results have been produced for this sample.
+At the end of Step 6D, Step 6E remained pending: review label leakage and define masked embedding inputs. Separating `ground_truth_type` alone is insufficient because the original `datum` schema tag still exposes the record type. No embeddings, DBStream clustering, or ARI results have been produced for this sample.
+
+## Step 6E: verification and initial wrapper removal
+
+The [preparation summary](theia_embedding_preparation_summary.json) records the latest verified results:
+
+- 250 records, 50 per type, with zero schema-label mismatches.
+- All 250 original records contain their own type label.
+- Removing the outer wrapper leaves 50 prepared texts containing their own label, all Subject records.
+- Regenerating the candidate inputs matches the saved local file byte for byte; its SHA-256 is included in the summary.
+
+These counts use case-sensitive substring matching against each record's own label. Zero matches for the other types does not establish that their payloads are free of type clues. Full masking and embedding/clustering experiments remain unfinished. Raw records and prepared inputs stay local.

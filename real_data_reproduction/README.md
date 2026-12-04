@@ -12,4 +12,4 @@ Status: Steps 5 through 6D are complete. The inspector streams record-type count
 
 These are pilot settings, not verified Auto-Prov author settings. The original download source still needs verification.
 
-Next is Step 6E: independently review the sample and determine which schema tags and other type-revealing information must be hidden before embedding. The current output retains original records and ground-truth labels and is not ready for embedding. RoBERTa, MPNet, DistilBERT, DBStream, and ARI evaluation remain future work.
+Step 6E is in progress: the sample passes count and label verification, and candidate embedding text is prepared by removing the outer CDM wrapper and serializing the payload consistently. Labels remain in a separate field. The diagnostic still finds the Subject label in all 50 Subject texts; masking is not complete. RoBERTa, MPNet, DistilBERT, DBStream, and ARI evaluation remain future work.
